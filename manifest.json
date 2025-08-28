@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Form Auto Solver",
+  "version": "1.0",
+  "description": "Menjawab otomatis Google Form",
+  "permissions": ["scripting", "activeTab"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "pp.png",
+      "48": "pp.png",
+      "128": "pp.png"
+    }
+  }
+}
